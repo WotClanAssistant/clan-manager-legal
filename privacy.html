@@ -109,8 +109,8 @@ Record">Lookups</td>
 <td data-label="
 
 Record">Server settings</td>
-<td data-label="What is in it">The server’s ID, the roles, channels and clans that a manager picked, and texts such as the welcome message</td>
-<td data-label="Where it comes from"><code>/setup</code></td>
+<td data-label="What is in it">The server’s ID, the date when it added the bot, the roles, channels and clans that a manager picked, and texts such as the welcome message</td>
+<td data-label="Where it comes from">When the server adds the bot, and <code>/setup</code></td>
 <td data-label="Who it is about">Servers, not people</td>
 </tr>
 <tr>
@@ -144,6 +144,7 @@ Record">Blocked server</td>
 <li>It changes a nickname to the in-game name when an officer presses a button.</li>
 <li>It lets members keep their roles while they play for another clan during an event.</li>
 <li>It welcomes new members, makes temporary voice channels, and runs polls.</li>
+<li>In its own support server, it gives a role to people who accept the rules of that server. The bot does not save who accepted them.</li>
 <li>It protects itself against abuse. The bot ignores someone for 10 minutes to 24 hours who uses it far too often. The developer then gets a note with the name of the server and this person’s Discord user ID. The bot deletes this note after 30 days.</li>
 </ul>
 <p>Nobody sells, rents or trades this data. It is not used for advertising, for profiles of people, or to train AI models.</p>
@@ -153,7 +154,7 @@ Record">Blocked server</td>
 <li><strong>Everyone in the server</strong> can look up the stats of any player. The card shows the clan, the tank counts and the tank classes. It never shows which Discord account belongs to the player.</li>
 <li><strong>Everyone who can see a poll</strong> can see who voted for what, as in Discord’s own polls. In an anonymous poll, the bot shows nobody who voted for what. It still keeps the vote with the Discord user ID, so the voter can change it.</li>
 <li><strong>Only you</strong> get suggestions from your own lookups. No command shows them to officers or other people.</li>
-<li><strong>The developer</strong> can open the database on the computer that runs the bot, to keep the bot working and to answer requests.</li>
+<li><strong>The developer</strong> can open the database on the computer that runs the bot, to keep the bot working and to answer requests. To answer a request, the developer can also get a copy of one person’s data, or delete it, with a command in Discord. Another command lists the servers that have the bot, with how many members and clans they have. Only the developer can use these commands and see their answers.</li>
 </ul>
 <h2>Other services the bot uses</h2>
 <p>The bot sends each service only what a feature needs.</p>
